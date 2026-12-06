@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" fill="none" role="img" aria-label="Rinova — Open Source Atelier">
+  <defs>
+    <radialGradient id="ambientGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#E8A855" stop-opacity="0.16"/>
+      <stop offset="52%" stop-color="#8A5422" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8A855" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E8A855" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#E8A855" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="0.5" y="0.5" width="1199" height="239" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Obsidian Surface + Soft Centered Amber Glow -->
+    <rect width="1200" height="240" fill="#09090B"/>
+    <rect width="1200" height="240" fill="url(#ambientGlow)"/>
+
+    <!-- Subtle Single Orbital Hairline -->
+    <circle cx="600" cy="120" r="190" stroke="#F4F4F6" stroke-opacity="0.045" stroke-width="1"/>
+
+    <!-- Centered Brand Lockup: Solaris Orbit + Rinova -->
+    <g transform="translate(600, 96)">
+      <g transform="translate(-108, -22)">
+        <circle cx="22" cy="22" r="17.2" stroke="#F4F4F6" stroke-width="2.2"/>
+        <path d="M22 11.7 A10.3 10.3 0 1 1 11.7 22" stroke="#F4F4F6" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="13.2" cy="15.4" r="2.3" fill="#E8A855"/>
+        <circle cx="22" cy="22" r="4.6" fill="#E8A855"/>
+      </g>
+      <text x="-44" y="13" fill="#F4F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="42" font-weight="600" letter-spacing="-1.0">Rinova</text>
+    </g>
+
+    <!-- Single Minimal Subtitle -->
+    <text x="600" y="156" text-anchor="middle" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15.5" letter-spacing="0.2">A glimmer enters the night. <tspan fill="#E8A855" font-family="Georgia, 'Times New Roman', serif" font-style="italic">Stars are born of words.</tspan></text>
+
+    <!-- Top Rim Highlight & Border -->
+    <rect x="180" y="0" width="840" height="1.2" fill="url(#rimLight)"/>
+    <rect x="0.5" y="0.5" width="1199" height="239" rx="16" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://app.jove-rina.top">
-    <img src="./assets/hero-banner.svg" alt="Rinova — Open Source Atelier" width="100%" />
+    <img src="./assets/hero-banner.svg" alt="Rinova — Open Source Studio" width="100%" />
   </a>
 </p>
 
